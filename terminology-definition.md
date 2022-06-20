@@ -3,7 +3,7 @@
 | Термін - група 1                                             | Визначення |      |
 | :----------------------------------------------------------- | ---------- | ---- |
 | 1. ЕМЗ, EHR  - Електронні медичні записи (картки), Electronic Health Records |            |      |
-| 1.1 EHR-S FM - Electronic Health Records-System Functional Model, функціональна модель ЕМЗ-системи | [ISO/HL7 10781:2015](https://www.iso.org/standard/57757.html), HL7 EHR System Functional Model and FHIR ([7.11 Appendix](https://build.fhir.org/ehr-fm.html)) |      |
+| 1.1 EHR-S FM - Electronic Health Records-System Functional Model, функціональна модель системи ЕМЗ | [ISO/HL7 10781:2015](https://www.iso.org/standard/57757.html), HL7 EHR System Functional Model and FHIR ([7.11 Appendix](https://build.fhir.org/ehr-fm.html)) |      |
 | 2. [FHIR](https://build.fhir.org/summary.html) – Fast Healthcare Interoperability Resources (hl7.org/fhir), Ресурси для швидкої взаємодії в галузі охорони здоров’я | це фреймворк стандартів наступного покоління, створений HL7. FHIR поєднує в собі найкращі характеристики лінійок продуктів HL7 v2, HL7 v3 і CDA, одночасно використовуючи останні веб-стандарти та приділяючи особливу увагу можливості реалізації. |      |
 
 
