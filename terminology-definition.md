@@ -9,7 +9,6 @@
 
 FHIR-EHR pages: [Smile CDR](https://www.smilecdr.com/our-blog/ehr-vendors-fhir) HAPI owner, [Endava](https://www.endava.com/en/blog/Engineering/2021/EHR-to-HL7-FHIR-Integration-The-Software-Developers-Guide-Part-1) — reimagining the relationship between people and technology.* 
 
-
 | Термін - група 2                                             | Визначення |      |
 | :----------------------------------------------------------- | ---------- | ---- |
 | [Автентифікація](https://uk.wikipedia.org/wiki/Автентифікація) | процедура встановлення належності користувачеві інформації в системі пред'явленого ним [ідентифікатора](https://uk.wikipedia.org/wiki/Ідентифікатор). |      |
@@ -23,3 +22,10 @@ FHIR-EHR pages: [Smile CDR](https://www.smilecdr.com/our-blog/ehr-vendors-fhir) 
 | Телеметрія                                                   |            |      |
 | Телерадіологія                                               |            |      |
 | Сервіс (Програмний сервіс, Веб-сервіс)              
+
+
+| Термін - група 3                        | Визначення |      |
+| --------------------------------------- | ---------- | ---- |
+| [API](https://en.wikipedia.org/wiki/API) — application programming interface. Прикладний програмний інтерфейс  | <ul><li>foo</li><li>foo2</li></ul>           |      |
+| Сервіс (Програмний сервіс, Веб-сервіс)                       |            |      |
+
